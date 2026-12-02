@@ -188,6 +188,14 @@ body {
   color: var(--teks-terang);
 }
 
+.logo-kanan {
+  height: 44px;
+  width: auto;
+  margin-left: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .merek-aplikasi svg {
   width: 36px;
   height: 36px;
